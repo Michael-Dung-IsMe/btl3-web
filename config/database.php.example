@@ -1,0 +1,9 @@
+<?php
+
+return [
+    'servername' => 'localhost',
+    'username'   => 'root',
+    'password'   => '',
+    'dbname'     => 'btl3_ltw',
+    'port'       => 3306,
+];

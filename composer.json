@@ -1,0 +1,16 @@
+{
+  "name": "user/btl3-ltw",
+  "description": "A project of a vanilla PHP for the Web Programming Subject",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Michael-Dung-IsMe",
+      "email": "phamdung140305@gmail.com"
+    }
+  ],
+  "require": {}
+}

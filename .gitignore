@@ -1,0 +1,8 @@
+/vendor
+.vscode/
+.idea/
+*.log
+
+testAcc.txt
+btl3_ltw_roadmap.md
+config/database.php

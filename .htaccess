@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────
+#  btl3-ltw — Apache URL Rewriting
+#
+#  Mục đích: Chuyển mọi request về index.php (Front Controller).
+#  Trước:  http://btl3.local/?controller=user&action=edit&id=1
+#  Sau:    http://btl3.local/users/1/edit
+#
+#  YÊU CẦU:
+#    1. Bật mod_rewrite trong Apache (httpd.conf):
+#       LoadModule rewrite_module modules/mod_rewrite.so
+#    2. AllowOverride All cho thư mục dự án
+# ─────────────────────────────────────────────────────────────
+
+RewriteEngine On
+
+# ── Nếu request là file/thư mục thật (CSS, JS, img) → bỏ qua ──
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# ── Chuyển toàn bộ request sang index.php ──
+RewriteRule ^(.*)$ index.php [QSA,L]
