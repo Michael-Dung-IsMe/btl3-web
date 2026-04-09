@@ -1,4 +1,4 @@
-# BTL 3 Môn Lập trình Web — Web Management System (Pure PHP MVC)
+# BTL 3 Môn Lập trình Web - Web Management System (Pure PHP MVC)
 
 Dự án xây dựng hệ thống quản trị Web (Admin Panel) bằng **PHP thuần (Pure PHP)** kết hợp với mô hình **MVC**, không sử dụng Framework có sẵn. Giao diện được tích hợp đẹp mắt với thư viện **SB Admin 2**.
 
@@ -25,7 +25,7 @@ btl3-ltw/
 │   └── ...             Thư mục View cho (users, categories, products, orders)
 ├── public/             CSS, JS, Vendor Assets
 ├── vendor/             Composer Autoloader
-├── index.php           Front Controller
+└── index.php           Front Controller
 ```
 
 ## Tính năng nổi bật (Features)
