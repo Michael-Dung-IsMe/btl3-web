@@ -1,8 +1,8 @@
-# 🛒 BTL 3 Môn Lập trình Web — Web Management System (Pure PHP MVC)
+# BTL 3 Môn Lập trình Web — Web Management System (Pure PHP MVC)
 
 Dự án xây dựng hệ thống quản trị Web (Admin Panel) bằng **PHP thuần (Pure PHP)** kết hợp với mô hình **MVC**, không sử dụng Framework có sẵn. Giao diện được tích hợp đẹp mắt với thư viện **SB Admin 2**.
 
-## 🏗 Tổng quan kiến trúc
+## Tổng quan kiến trúc
 
 Dự án được tổ chức theo mô hình MVC (Model-View-Controller) cực kỳ nhẹ và dễ mở rộng:
 
@@ -28,7 +28,7 @@ btl3-ltw/
 ├── index.php           Front Controller
 ```
 
-## ✨ Tính năng nổi bật (Features)
+## Tính năng nổi bật (Features)
 
 Dự án đã đạt trạng thái Production-Ready với đầy đủ các nghiệp vụ quản lý:
 
@@ -43,7 +43,7 @@ Dự án đã đạt trạng thái Production-Ready với đầy đủ các nghi
 - **📊 Bảng điều khiển (Dashboard)**: Tích hợp Dashboard API Controller truy xuất cơ sở dữ liệu thật để vẽ biểu đồ Chart.js tự động.
 - **🔍 UI/UX**: Tích hợp phân trang, sắp xếp, tìm kiếm linh hoạt trên nhiều trường dữ liệu, hiển thị thông báo thao tác.
 
-## 🚀 Hướng dẫn cài đặt (Setup)
+## Hướng dẫn cài đặt (Setup)
 
 **1. Clone dự án và cấu hình thư mục**
 Tải dự án về và đặt vào thư mục htdocs (nếu dùng XAMPP), www (nếu dùng WAMP), hoặc thư mục root của máy chủ bạn dùng.
@@ -70,7 +70,7 @@ _Lệnh này sẽ tự động tạo Schema database và nhúng dữ liệu gi�
 **4. Khởi chạy**
 Mở trình duyệt và gõ `http://localhost/btl3-ltw` (hoặc domain ảo tương ứng của bạn) để bắt đầu.
 
-## 🔄 Vòng đời ứng dụng (Request Workflow)
+## Vòng đời ứng dụng (Request Workflow)
 
 1. Client gửi yêu cầu lên Server -> `.htaccess` tóm mọi đường dẫn và chuyển về cho `index.php`.
 2. `index.php` (Front Controller) khởi tạo lớp `Router`.
